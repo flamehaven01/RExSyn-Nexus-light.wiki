@@ -1,4 +1,3 @@
-# RExSyn Nexus Light – Overview & Full Edition Preview
 
 ---
 
